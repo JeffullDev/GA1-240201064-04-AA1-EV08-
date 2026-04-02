@@ -1,4 +1,4 @@
-# 📊 Actividad 2 – Replicación de Gráficas con Matplotlib
+# 📊 EV08 – Visualización de Datos con Matplotlib
 
 **Aprendiz:** Juan Pablo Agudelo  
 
@@ -6,59 +6,56 @@
 
 ## 📌 Descripción
 
-Este notebook tiene como objetivo la **replicación de diferentes tipos de gráficas utilizando la librería Matplotlib en Python**, siguiendo las guías proporcionadas en clase.
+Este repositorio contiene el desarrollo completo de la **Evidencia de Aprendizaje EV08**, la cual abarca la **replicación y construcción de diferentes tipos de gráficas utilizando Matplotlib en Python**.
 
-La actividad se enfoca en reproducir fielmente cada uno de los ejemplos, respetando su estructura, estilo visual y configuración, con el fin de comprender el funcionamiento de las distintas representaciones gráficas.
+A lo largo del notebook se desarrollan múltiples ejercicios enfocados en la visualización de datos, siguiendo las guías proporcionadas en clase. Cada actividad fue realizada respetando la estructura, estilo y configuración de las gráficas originales.
 
 ---
 
 ## 🎯 Objetivo
 
-Desarrollar habilidades en la visualización de datos mediante la creación y personalización de gráficas, aplicando tanto la interfaz **Pyplot** como el enfoque orientado a objetos (**OO**).
+Fortalecer habilidades en el uso de herramientas de visualización de datos mediante la implementación de diferentes tipos de gráficas, comprendiendo su aplicación en el análisis de información.
 
 ---
 
-## 📂 Contenido
+## 📂 Contenido de la EV08
 
-El desarrollo de la actividad incluye los siguientes tipos de gráficas:
+### 🔹 Actividad 1
+- Fundamentos iniciales de visualización
+- Configuración básica de gráficos
+- Uso de Matplotlib y estructuras básicas
 
-### 🔹 Estructura de una gráfica
-- Creación de figuras y ejes
-- Títulos, etiquetas, leyendas y anotaciones
+### 🔹 Actividad 2
+- Replicación de ejercicios obligatorios
+- Uso de interfaz Pyplot y enfoque orientado a objetos (OO)
+- Implementación de múltiples tipos de gráficas
 
-### 🔹 Interfaz Pyplot vs OO
-- Uso básico de `plt.plot()`
-- Uso de `fig, ax = plt.subplots()`
+### 🔹 Actividad 3
+- Desarrollo complementario del notebook
+- Integración de diferentes tipos de visualizaciones
+- Aplicación práctica de los conceptos aprendidos
 
-### 🔹 Gráficas Univariantes
-- Histogramas (básico, acumulativo, normalizado)
-- Boxplots (básico y personalizado)
-- Violin plots (básico y personalizado)
-- Gráficas de línea (simples y comparativas)
+---
 
-### 🔹 Gráficas Bivariantes
-- Scatter plots (simples y avanzados)
-- Gráficas con regresión
-- Heatmaps (básicos, personalizados y de correlación)
+## 📊 Tipos de gráficas desarrolladas
 
-### 🔹 Gráficas Categóricas
-- Barras apiladas
-- Barras agrupadas
-- Barras personalizadas
-- Barras con etiquetas
+- Gráficas univariantes (histogramas, boxplots, violin plots, líneas)
+- Gráficas bivariantes (scatter plots, regresión, heatmaps)
+- Gráficas categóricas (barras apiladas, agrupadas y personalizadas)
 
 ---
 
 ## 🛠️ Tecnologías utilizadas
 
-- Python
-- Matplotlib
-- NumPy
+- Python  
+- Matplotlib  
+- NumPy  
 
 ---
 
 ## ✅ Conclusión
 
-A través de esta actividad se logró comprender cómo construir y personalizar diferentes tipos de gráficas, fortaleciendo habilidades clave en el análisis y visualización de datos.
+El desarrollo de esta evidencia permitió comprender la importancia de la visualización de datos en el análisis de información, así como el uso de herramientas como Matplotlib para representar datos de manera clara y efectiva.
 
 ---
+
