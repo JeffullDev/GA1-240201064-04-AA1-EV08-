@@ -1,61 +1,48 @@
-# 📊 EV08 – Visualización de Datos con Matplotlib
+📊 EV08 – Representación Gráfica con Matplotlib
+Aprendiz: Jeffry López Aguirre
 
-**Aprendiz:** Juan Pablo Agudelo  
+📌 Resumen del Proyecto
+Este repositorio está dedicado al desarrollo de la Evidencia de Aprendizaje EV08, centrada en la implementación y reproducción de diversos esquemas visuales utilizando la librería Matplotlib en Python.
 
----
+El trabajo realizado en el notebook se enfoca en la transformación de datos en información visual, siguiendo estrictamente los lineamientos técnicos vistos en formación. Cada ejercicio se diseñó cuidando la fidelidad estética y la configuración técnica de los modelos originales.
 
-## 📌 Descripción
+🎯 Finalidad
+Potenciar la capacidad técnica en el manejo de librerías de visualización, permitiendo una interpretación más profunda de los datos a través de representaciones gráficas precisas y profesionales.
 
-Este repositorio contiene el desarrollo completo de la **Evidencia de Aprendizaje EV08**, la cual abarca la **replicación y construcción de diferentes tipos de gráficas utilizando Matplotlib en Python**.
+📂 Estructura de la EV08
+🔹 Actividad 1
+Bases y principios de la graficación.
 
-A lo largo del notebook se desarrollan múltiples ejercicios enfocados en la visualización de datos, siguiendo las guías proporcionadas en clase. Cada actividad fue realizada respetando la estructura, estilo y configuración de las gráficas originales.
+Ajustes esenciales del entorno visual.
 
----
+Manejo de sintaxis básica en Matplotlib.
 
-## 🎯 Objetivo
+🔹 Actividad 2
+Ejecución de ejercicios prácticos obligatorios.
 
-Fortalecer habilidades en el uso de herramientas de visualización de datos mediante la implementación de diferentes tipos de gráficas, comprendiendo su aplicación en el análisis de información.
+Aplicación de métodos vía Pyplot y el paradigma Orientado a Objetos (OO).
 
----
+Construcción de diagramas con múltiples capas y estilos.
 
-## 📂 Contenido de la EV08
+🔹 Actividad 3
+Extensión y profundización del cuaderno de trabajo.
 
-### 🔹 Actividad 1
-- Fundamentos iniciales de visualización
-- Configuración básica de gráficos
-- Uso de Matplotlib y estructuras básicas
+Consolidación de diversas metodologías de visualización.
 
-### 🔹 Actividad 2
-- Replicación de ejercicios obligatorios
-- Uso de interfaz Pyplot y enfoque orientado a objetos (OO)
-- Implementación de múltiples tipos de gráficas
+Aplicación de lógica de datos en casos prácticos.
 
-### 🔹 Actividad 3
-- Desarrollo complementario del notebook
-- Integración de diferentes tipos de visualizaciones
-- Aplicación práctica de los conceptos aprendidos
+📈 Categorías de Visualización
+Análisis Univariante: Histogramas, diagramas de caja (boxplots), gráficos de violín y series temporales.
 
----
+Relaciones Bivariantes: Mapas de calor (heatmaps), gráficos de dispersión (scatter plots) y líneas de tendencia.
 
-## 📊 Tipos de gráficas desarrolladas
+Datos Categóricos: Diagramas de barras (agrupadas, apiladas y estilizadas).
 
-- Gráficas univariantes (histogramas, boxplots, violin plots, líneas)
-- Gráficas bivariantes (scatter plots, regresión, heatmaps)
-- Gráficas categóricas (barras apiladas, agrupadas y personalizadas)
+🛠️ Stack Tecnológico
+Lenguaje: Python
 
----
+Librerías: Matplotlib y NumPy
 
-## 🛠️ Tecnologías utilizadas
-
-- Python  
-- Matplotlib  
-- NumPy  
-
----
-
-## ✅ Conclusión
-
-El desarrollo de esta evidencia permitió comprender la importancia de la visualización de datos en el análisis de información, así como el uso de herramientas como Matplotlib para representar datos de manera clara y efectiva.
-
----
+✅ Reflexión Técnica
+La ejecución de esta evidencia facilitó la apropiación de conceptos clave sobre la comunicación visual de datos. Se logró dominar el uso de Matplotlib como herramienta fundamental para exponer hallazgos de manera analítica, clara y estéticamente funcional.
 
